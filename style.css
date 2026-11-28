@@ -6,70 +6,185 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f3f7ed;
-    color: #263b2b;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f8ef;
+    color: #243b2b;
+    min-height: 100vh;
 }
 
-header {
-    background: #245c38;
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #174d35;
     color: white;
-    text-align: center;
-    padding: 30px 15px;
 }
 
-header h1 {
-    font-size: 36px;
+.navbar h2 {
+    font-size: 27px;
+}
+
+.navbar span {
+    font-size: 14px;
+    color: #d9edda;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.tagline {
+    color: #478253;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #38834c;
+}
+
+.description {
+    line-height: 1.8;
+    color: #657568;
+    max-width: 550px;
+}
+
+.assistant-box {
+    background: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(25, 75, 45, 0.10);
+    text-align: center;
+}
+
+.mic-icon {
+    font-size: 48px;
     margin-bottom: 10px;
 }
 
-main {
-    max-width: 650px;
-    margin: 40px auto;
-    padding: 30px;
-    background: white;
-    border-radius: 18px;
-    text-align: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-}
-
-main h2 {
+.assistant-box h2 {
     color: #245c38;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
-main p {
-    margin: 15px 0;
-    line-height: 1.6;
+.assistant-box p {
+    line-height: 1.7;
+    color: #667568;
 }
 
 #micButton {
-    background: #287c46;
+    background: linear-gradient(135deg, #2f8b4b, #175c37);
     color: white;
     border: none;
-    padding: 18px 30px;
-    border-radius: 30px;
-    font-size: 18px;
+    padding: 17px 32px;
+    border-radius: 40px;
+    font-size: 17px;
+    font-weight: bold;
     cursor: pointer;
-    margin: 20px;
+    margin: 22px 0;
+    transition: 0.3s;
 }
 
 #micButton:hover {
-    background: #174d2c;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(35, 105, 55, 0.25);
 }
 
-main div {
-    background: #f3f7ed;
+#status {
+    color: #32804a;
+    font-weight: bold;
+}
+
+.result {
+    background: #f1f7ee;
     padding: 20px;
     margin-top: 20px;
-    border-radius: 12px;
+    border-radius: 14px;
+    text-align: left;
+    overflow-wrap: anywhere;
 }
 
-main h3 {
+.result h3 {
     color: #245c38;
     margin-bottom: 10px;
 }
 
-#status {
-    color: #287c46;
+.answer-box {
+    background: #eaf5e9;
+}
+
+.hero-image {
+    background: linear-gradient(145deg, #dcefd8, #b9d9b7);
+    min-height: 380px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(25, 75, 45, 0.08);
+}
+
+.plant {
+    font-size: 120px;
+    margin-bottom: 20px;
+}
+
+.hero-image h2 {
+    color: #205b36;
+    font-size: 24px;
+}
+
+.hero-image p {
+    color: #52745a;
+    margin-top: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #66806a;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        min-height: 260px;
+    }
+
+    .assistant-box {
+        padding: 20px;
+    }
 }
