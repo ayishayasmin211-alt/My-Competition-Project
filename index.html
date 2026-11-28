@@ -6,125 +6,229 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VaniKisan | Smart Farming Assistant</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="navbar">
-    <div class="brand">
-        <span class="brand-icon">🌱</span>
-        <div>
-            <h2>VaniKisan</h2>
-            <small>Ask • Learn • Grow</small>
-        </div>
-    </div>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">🌱</span>
+            <span>Vani<span class="brand-highlight">Kisan</span></span>
+        </a>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#features">Features</a>
-        <a href="#about">About</a>
-    </nav>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About</a>
+        </nav>
 
-    <span class="header-tag">🌿 Smart Farming</span>
-</header>
+        <a href="#assistant" class="nav-button">Try Assistant ↗</a>
+    </header>
 
-<main id="home">
+    <main>
 
-    <section class="hero">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">✦ SMART AGRICULTURE • POWERED BY AI</span>
 
-        <div class="hero-text">
-            <span class="eyebrow">🌱 YOUR AI FARMING ASSISTANT</span>
+                <h1>
+                    Your Farm.<br>
+                    Your Voice.<br>
+                    <span>Our Intelligence.</span>
+                </h1>
 
-            <h1>
-                Smart Answers<br>
-                for a <span>Better Farming</span><br>
-                Future.
-            </h1>
+                <p class="hero-description">
+                    Meet VaniKisan — your smart farming companion.
+                    Ask questions in your own language and get helpful
+                    agricultural guidance through voice.
+                </p>
 
-            <p>
-                Ask your farming questions in Tamil or English
-                and get simple, helpful crop guidance.
-            </p>
+                <div class="hero-buttons">
+                    <a href="#assistant" class="primary-button">Talk to VaniKisan ↗</a>
+                    <a href="#features" class="secondary-button">Explore Features</a>
+                </div>
 
-            <div class="hero-points">
-                <span>✓ Easy to use</span>
-                <span>✓ Farmer friendly</span>
-            </div>
-        </div>
-
-        <div class="assistant-card">
-            <div class="mic-circle">🎙️</div>
-
-            <h2>Talk to VaniKisan</h2>
-            <p>Ask anything about your crops.</p>
-
-            <button id="micButton">🎤 Start Speaking</button>
-
-            <p id="status">Ready to help you!</p>
-
-            <div class="question-box">
-                <h3>🗣️ Your Question</h3>
-                <p id="question">Your question will appear here...</p>
+                <div class="hero-note">
+                    <span>🌿</span>
+                    <p>Smart guidance for a better farming future.</p>
+                </div>
             </div>
 
-            <div class="answer-box">
-                <h3>🌿 VaniKisan's Answer</h3>
-                <p id="answer">Your farming guidance will appear here...</p>
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85"
+                    alt="Beautiful green agricultural farmland">
+                <div class="image-caption">
+                    <span class="caption-icon">🌾</span>
+                    <div>
+                        <strong>Growing a Greener Future</strong>
+                        <small>Technology meets agriculture</small>
+                    </div>
+                </div>
             </div>
-        </div>
+        </section>
 
-    </section>
+        <!-- ASSISTANT SECTION -->
+        <section class="assistant-section" id="assistant">
+            <div class="section-heading">
+                <span class="eyebrow">YOUR PERSONAL FARMING ASSISTANT</span>
+                <h2>Just Ask. <span>VaniKisan Knows.</span></h2>
+                <p>Speak naturally and get assistance for your farming questions.</p>
+            </div>
 
-    <section class="features" id="features">
+            <div class="assistant-card">
+                <div class="assistant-top">
+                    <div class="assistant-profile">
+                        <div class="assistant-avatar">🌱</div>
+                        <div>
+                            <h3>VaniKisan AI</h3>
+                            <span class="online-status">● Ready to assist</span>
+                        </div>
+                    </div>
+                    <span class="ai-label">AI ASSISTANT</span>
+                </div>
 
-        <div class="feature-card">
-            <span>🌱</span>
-            <h3>Crop Guidance</h3>
-            <p>Helpful farming suggestions.</p>
-        </div>
+                <div class="assistant-body">
+                    <p class="assistant-welcome">
+                        Vanakkam! Welcome to VaniKisan. 🌿
+                    </p>
+                    <p class="assistant-hint">
+                        Tap the microphone and ask your farming question.
+                    </p>
 
-        <div class="feature-card">
-            <span>🌐</span>
-            <h3>Regional Language</h3>
-            <p>Ask questions in Tamil.</p>
-        </div>
+                    <button id="micButton" class="mic-button" type="button">
+                        <span>🎙️</span>
+                    </button>
 
-        <div class="feature-card">
-            <span>🎙️</span>
-            <h3>Voice Assistant</h3>
-            <p>Speak naturally and easily.</p>
-        </div>
+                    <p class="mic-label">Tap to Start Speaking</p>
+                    <p id="status" class="status">Ready to listen...</p>
 
-        <div class="feature-card">
-            <span>🌾</span>
-            <h3>Farmer First</h3>
-            <p>Technology made for farmers.</p>
-        </div>
+                    <div class="question-box">
+                        <label>Your Question</label>
+                        <div id="question" class="question-content">
+                            Your voice question will appear here...
+                        </div>
+                    </div>
 
-    </section>
+                    <div class="answer-box">
+                        <div class="answer-heading">
+                            <span>🌿</span>
+                            <strong>VaniKisan's Answer</strong>
+                        </div>
+                        <div id="answer" class="answer-content">
+                            Your farming guidance will appear here...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section class="about" id="about">
-        <h2>Growing Together with Farmers</h2>
-        <p>
-            VaniKisan aims to make farming information
-            easier to access through voice technology.
-        </p>
-    </section>
+        <!-- FEATURES SECTION -->
+        <section class="features-section" id="features">
+            <div class="section-heading">
+                <span class="eyebrow">WHAT WE OFFER</span>
+                <h2>Smarter Farming Starts <span>Here.</span></h2>
+                <p>Simple technology designed to support farmers.</p>
+            </div>
 
-</main>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎙️</div>
+                    <h3>Voice Assistance</h3>
+                    <p>Ask farming questions using your voice in a simple and natural way.</p>
+                </div>
 
-<footer>
-    <h2>🌱 VaniKisan</h2>
-    <p>Farm Smart • Grow Better • Live Green</p>
-    <small>Made with care for Indian Farmers</small>
-</footer>
+                <div class="feature-card">
+                    <div class="feature-icon">🌾</div>
+                    <h3>Crop Guidance</h3>
+                    <p>Get helpful information about crops and common farming concerns.</p>
+                </div>
 
-<script src="app.js"></script>
+                <div class="feature-card">
+                    <div class="feature-icon">🍃</div>
+                    <h3>Plant Health</h3>
+                    <p>Understand common plant symptoms and explore possible causes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Support</h3>
+                    <p>Get quick, accessible responses to your agricultural questions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+            <div class="section-heading">
+                <span class="eyebrow">SIMPLE • SMART • ACCESSIBLE</span>
+                <h2>How <span>VaniKisan Works</span></h2>
+                <p>Three simple steps to get started.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <div class="step-icon">🎤</div>
+                    <h3>Speak</h3>
+                    <p>Tap the microphone and ask your farming question.</p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <div class="step-icon">🤖</div>
+                    <h3>Understand</h3>
+                    <p>VaniKisan processes your question and prepares guidance.</p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <div class="step-icon">🌱</div>
+                    <h3>Learn</h3>
+                    <p>Read the response and make more informed farming decisions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1000&q=85"
+                    alt="Farmer working in a green field">
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">OUR PURPOSE</span>
+                <h2>Empowering Farmers Through <span>Technology.</span></h2>
+                <p>
+                    VaniKisan aims to make agricultural information more
+                    accessible through voice-based assistance and AI technology.
+                    Our goal is to help farmers access useful guidance in a
+                    simple and convenient way.
+                </p>
+                <a href="#assistant" class="primary-button">Explore VaniKisan ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="brand">
+            <span class="brand-icon">🌱</span>
+            <span>Vani<span class="brand-highlight">Kisan</span></span>
+        </a>
+
+        <p>Growing smarter. Farming better. Together.</p>
+        <small>© 2026 VaniKisan. All rights reserved.</small>
+    </footer>
+
+    <script src="app.js"></script>
 
 </body>
 </html>
-
-
-
-
-  
 
