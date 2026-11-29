@@ -256,11 +256,18 @@ function speakAnswer(answer) {
     if ("speechSynthesis" in window) {
         window.speechSynthesis.cancel();
 
-        const speech = new SpeechSynthesisUtterance(answer);
+        const cleanAnswer = answer
+            .replace(/\*\*/g, "")
+            .replace(/\*/g, "")
+            .replace(/#/g, "")
+            .replace(/_/g, "")
+            .replace(/`/g, "")
+            .replace(/-/g, " ");
+
+        const speech = new SpeechSynthesisUtterance(cleanAnswer);
         speech.lang = "ta-IN";
         speech.rate = 0.9;
 
         window.speechSynthesis.speak(speech);
     }
 }
-
