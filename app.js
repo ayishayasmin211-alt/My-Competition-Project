@@ -25,18 +25,44 @@ if (SpeechRecognition) {
         }
     });
 
-    recognition.onresult = (event) => {
-        const question =
-            event.results[event.results.length - 1][0].transcript;
+ recognition.onresult = async (event) => {
+    const question =
+        event.results[event.results.length - 1][0].transcript;
 
-        questionText.textContent = question;
-        statusText.textContent = "Question received!";
+    questionText.textContent = question;
+    statusText.textContent = "Getting AI answer...";
+    answerText.textContent = "Please wait...";
 
-        const answer = getFarmerAnswer(question);
+    try {
+        const response = await fetch("/api/ask", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ question: question })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.error || "AI request failed");
+        }
+
+        const answer = data.answer;
         answerText.textContent = answer;
+        statusText.textContent = "Answer received!";
 
         speakAnswer(answer);
-    };
+
+    } catch (error) {
+        console.error("AI Error:", error);
+
+        answerText.textContent =
+            "மன்னிக்கவும்! பதில் பெற முடியவில்லை. மீண்டும் முயற்சி செய்யுங்கள்.";
+
+        statusText.textContent = "AI connection failed.";
+    }
+};
 
     recognition.onerror = () => {
         statusText.textContent =
